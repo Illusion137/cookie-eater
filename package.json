@@ -1,0 +1,43 @@
+{
+  "name": "cookie-eater",
+  "version": "1.0.0",
+  "description": "Cookie library with browser cookie fetching",
+  "keywords": [
+    "cookie",
+    "cookies",
+    "cookiejar"
+  ],
+  "homepage": "https://github.com/Illusion137/cookie-eater#readme",
+  "bugs": {
+    "url": "https://github.com/Illusion137/cookie-eater/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Illusion137/cookie-eater.git"
+  },
+  "license": "MIT",
+  "author": "Sumi!",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "@types/path-browserify": "^1.0.3",
+    "axios": "^1.19.0",
+    "cookie-eater": "file:.",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@sumi137/chrome-cookies-secure": "^3.0.6",
+    "path-browserify": "^1.0.1",
+    "react-native-uuid": "^2.0.4"
+  }
+}

@@ -1,2 +1,2 @@
 # cookie-eater
-Cookie library with browser cookie fetching
+Cookie library with Chrome cookie fetching
